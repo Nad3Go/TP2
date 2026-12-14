@@ -1,0 +1,558 @@
+/* =============== COULEURS ET FONTS ===============
+
+   Noir bleuté  : #0B1017
+   Bleu nuit    : #111923
+   Orange       : #EFA45E
+   Crème        : #F0E6D2
+   Vert forêt   : #64755B
+
+   Roboto       : font-family: "Roboto", sans-serif;
+   Orbitron     : font-family: "Orbitron", sans-serif;
+
+   ================================================= */
+
+/* ===== STYLE GLOBAL ===== */
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    scroll-margin-top: 90px;
+    color: white
+}
+body{
+    background-color: #111923;
+}
+
+/* ===== HEADER ET NAVIGATION ===== */
+
+header{
+    background-color: #0B1017;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    border-bottom: 2px solid #EFA45E;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+header img{
+    display: block;
+    width: 130px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 30px
+}
+nav a{
+    color: #F0E6D2;
+    font-family: "Orbitron", sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 10px;
+    border-right: 2px solid #EFA45E;
+    border-left: 2px solid #EFA45E;
+}
+nav a:hover{
+    color: #EFA45E;
+}
+header ion-icon {
+    font-size: 38px;
+    color: #F0E6D2;
+    transition: color 0.3s;
+}
+header ion-icon:hover {
+    color: #EFA45E;
+}
+
+/* ===== INTRODUCTION ===== */
+
+#banniere {
+    background-image: url("../media/img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 815px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-bottom: 3px solid #64755B;
+}
+#banniere img {
+    width: 600px;
+}
+#disclaimer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 5px solid #EFA45E;
+    border-radius: 20px;
+
+    padding: 20px;
+    gap: 20px;
+    margin: 20px auto;
+    width: fit-content;
+}
+#disclaimer-titre{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+#disclaimer-titre ion-icon{
+    color: #EFA45E;
+    font-size: 50px;
+} 
+#disclaimer-titre h4{
+    color: #EFA45E;
+    font-size: xx-large;
+    text-shadow: 0 0 20px #EFA45E;
+    font-family: "Orbitron", sans-serif;
+}
+#disclaimer p{
+    color: #F0E6D2;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+#disclaimer a{
+    text-decoration: none;
+    font-family: "Orbitron", sans-serif;
+    color: #F0E6D2;
+    font-size: 25px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+#disclaimer a:hover{
+    cursor: pointer;
+    color: #EFA45E;
+}
+#presentation{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 3px solid #64755B;
+    height: 815px;
+    gap: 50px;
+    border-bottom: 3px solid #64755B;
+    padding: 20px;
+    background-color: #0B1017;
+}
+#intro-texte{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30%;
+    gap: 30px;
+}
+#intro-texte h3 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 20px #EFA45E;
+    font-size: 28px;
+    text-decoration: underline;
+}
+#intro-texte p{
+    color: #F0E6D2;
+    font-family: "Roboto", sans-serif;
+    font-size: 25px;
+    text-align: left;
+    text-indent: 15px;
+}
+#presentation img{
+    display: block;
+    width: 50%;
+    border-radius: 20px;
+    border: 5px solid #EFA45E;
+}
+#informations {
+    display: grid;
+    grid-template-columns: 30% 30% 30%;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    text-align: center;
+    border-bottom: 3px solid #64755B;
+}
+#informations ion-icon {
+    font-size: 40px;
+    color: #EFA45E;
+}
+#informations h3 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 10px #EFA45E;
+    font-size: 20px;
+    margin: 10px 0;
+}
+#informations p {
+    font-family: "Roboto", sans-serif;
+    color: #F0E6D2;
+    font-size: 18px;
+}
+#bande-annonce {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+    background-color: #0B1017;
+    border-bottom: 3px solid #64755B;
+}
+#bande-annonce h3 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 20px #EFA45E;
+    font-size: 28px;
+}
+#bande-annonce iframe {
+    width: 960px;
+    height: 540px;
+    border-radius: 20px;
+    border: 5px solid #EFA45E;
+}
+
+/* ===== SYSTÈME SOLAIRE ===== */
+
+#systeme-solaire {
+    padding: 50px;
+    font-family: "Roboto", sans-serif;
+    border-bottom: 3px solid #64755B;
+    text-align: center;
+}
+#systeme-solaire h2 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 20px #EFA45E;
+    font-size: 32px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+}
+#galerie-astres {
+    display: grid;
+    grid-template-columns: 31% 31% 31%;
+    justify-content: center;
+    gap: 30px;
+    width: 85%;
+    margin: 40px auto;
+}
+.astre {
+    background-color: #0B1017;
+    border-radius: 20px;
+    border: 3px solid #64755B;
+}
+.astre img {
+    border-radius: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    transition: transform 0.2s;
+}
+.astre img:hover {
+    transform: scale(1.80);
+    border: 5px solid #EFA45E;
+}
+.astre h4 {
+    color: #EFA45E;
+    margin-top: 10px;
+    text-shadow: 0 0 20px #EFA45E;
+    font-family: "Orbitron", sans-serif;
+    font-size: 22px;
+}
+.astre p {
+    color: #F0E6D2;
+    padding: 20px;
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+}
+
+/* ===== VOYAGEURS ===== */
+
+#voyageurs {
+    padding: 50px;
+    text-align: center;
+    border-bottom: 3px solid #64755B;
+    background-color: #0B1017;
+}
+#voyageurs h2 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 20px #EFA45E;
+    font-size: 32px;
+    text-decoration: underline;
+}
+#voyageurs p {
+    color: #F0E6D2;
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    width: 70%;
+    margin: 30px auto;
+}
+#voyageurs table {
+    width: 85%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #111923;
+    font-size: 18px;
+}
+#voyageurs th {
+    color: #EFA45E;
+    font-family: "Orbitron", sans-serif;
+    text-shadow: 0 0 10px #EFA45E;
+    padding: 20px;
+    border: 3px solid #64755B;
+}
+#voyageurs tbody tr:hover {
+    background-color: #0B1017;
+}
+#voyageurs td {
+    color: #F0E6D2;
+    padding: 10px;
+    font-family: "Roboto", sans-serif;
+    border: 1px solid #64755B;
+}
+#voyageurs img {
+    width: 100px;
+    border-radius: 5px;
+    transition: transform 0.3s;
+    display: block;
+    margin: auto;
+}
+#voyageurs img:hover {
+    transform: scale(1.10);
+}
+
+/* ===== NOMAÏS ===== */
+
+#nomaïs {
+    padding: 50px;
+    text-align: center;
+}
+#nomaïs h2 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 20px #EFA45E;
+    font-size: 32px;
+    text-decoration: underline;
+}
+.nomai {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 85%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #0B1017;
+    border-radius: 20px;
+    text-align: left;
+    box-sizing: border-box;
+    border: 3px solid #64755B;
+}
+.nomai img {
+    width: 45%;
+    border: 5px solid #EFA45E;
+    border-radius: 20px;
+}
+.nomai div {
+    width: 45%;
+}
+.nomai h3 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    font-size: 24px;
+    text-shadow: 0 0 10px #EFA45E;
+    margin-bottom: 20px;
+}
+.nomai p {
+    font-family: "Roboto", sans-serif;
+    color: #F0E6D2;
+    font-size: 18px;
+    line-height: 1.5;
+}
+/* =============== CONCLUSION =============== */
+
+#conclusion {
+    background-color: #111923;
+    text-align: center;
+    padding-bottom: 20px;
+}
+#banniere-fin {
+    background-image: url("../media/img/conclusion.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 100px;
+    height: 100%;
+    border-top: 3px solid #64755B;
+    border-bottom: 3px solid #64755B;
+}
+#conclusion h2 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    text-shadow: 0 0 20px #EFA45E;
+    font-size: 32px;
+    margin-top: 50px;
+    text-decoration: underline;
+}
+#conclusion p {
+    font-family: "Roboto", sans-serif;
+    color: #F0E6D2;
+    font-size: 20px;
+    text-shadow: 0 0 15px black;
+    width: 75%;
+    margin: 30px auto;
+}
+#questions {
+    display: flex;
+    justify-content: space-around;
+    width: 85%;
+    margin: 60px auto;
+}
+.question {
+    width: 30%;
+}
+.question ion-icon {
+    font-size: 60px;
+    color: #EFA45E;
+}
+.question h3 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 24px;
+    text-shadow: 0 0 10px #EFA45E;
+    color: #EFA45E;
+}
+#question-finale {
+    padding-top: 20px;
+    font-style: italic;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #0B1017;
+    color: #F0E6D2;
+    padding: 25px;
+    border-top: 2px solid #EFA45E;
+    font-family: "Roboto", sans-serif;
+}
+#footer-contenu {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: auto;
+    gap: 40px;
+}
+footer h3 {
+    font-family: "Orbitron", sans-serif;
+    color: #EFA45E;
+    font-size: 24px;
+    text-shadow: 0 0 10px #EFA45E;
+}
+footer p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+#footer-presentation {
+    width: 30%;
+}
+#footer-presentation img {
+    width: 70%;
+}
+
+/* Réseaux sociaux */
+
+#reseaux-sociaux {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+#reseaux-sociaux ion-icon {
+    font-size: 35px;
+    color: #F0E6D2;
+    transition: color 0.3s;
+}
+#reseaux-sociaux ion-icon:hover {
+    color: #EFA45E;
+}
+
+/* Sources */
+
+#sources {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#sources a {
+    color: #F0E6D2;
+    text-decoration: none;
+    transition: color 0.3s;
+    width: fit-content;
+}
+#sources a:hover {
+    color: #EFA45E;
+}
+#sources a::before {
+    content: "›";
+    color: #EFA45E;
+    margin-right: 10px;
+}
+
+/* Formulaire */
+
+#suggestions {
+    width: 35%;
+}
+#suggestions form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+#suggestions input,
+#suggestions select,
+#suggestions textarea {
+    background-color: #111923;
+    color: #F0E6D2;
+    border: 1px solid #64755B;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+#suggestions label {
+    margin-top: 10px;
+}
+#suggestions button {
+    background-color: #EFA45E;
+    color: #0B1017;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    margin-top: 15px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#suggestions button:hover {
+    background-color: #F0E6D2;
+}
+
+/* Crédits */
+
+#credits {
+    border-top: 1px solid #64755B;
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 20px;
+}
+#credits p {
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+}

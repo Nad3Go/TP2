@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr-ca">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outer Wilds - TP2</title>
+    <!--///// CSS /////-->
+    <link href="assets/css/styles.css" rel="stylesheet">
+    <!-- ///// Google Fonts /////-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- ///// Icon du site ///// -->
+    <link rel="icon" href="assets/media/img/icon.png"> <!-- Non vu en classe, vu en ligne -->
+</head>
+
+<body id="accueil">
+    <!-- ///// SCRIPTS ///// -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <header>
+        <img src="assets/media/img/logo.png" alt="Outer Wilds">
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#presentation">Introduction</a>
+            <a href="#systeme-solaire">Le système solaire</a>
+            <a href="#voyageurs">Les voyageurs</a>
+            <a href="#nomaïs">Les Nomaïs</a>
+            <a href="#conclusion">Au-delà</a>
+        </nav>
+        <a href="https://nad3go.github.io/MonTP2/" id="github"><ion-icon name="logo-github"></ion-icon></a>
+    </header>
+
+    <main>
+        <section>
+
+            <div id="banniere">
+                <img src="assets/media/img/logo_outline.png" alt="Outer Wilds">
+            </div>
+
+            <div id="disclaimer">
+                <div id="disclaimer-titre">
+                    <ion-icon name="warning-outline"></ion-icon>
+                    <h4>Attention !</h4>
+                    <ion-icon name="warning-outline"></ion-icon>
+                </div>
+                <p>
+                    L'expérience d'Outer Wilds repose entièrement sur la découverte.<br> Certaines informations
+                    présentes sur ce site pourraient compromettre votre expérience de jeu. À vos risques!
+                </p>
+                <a href="#presentation">Continuer</a>
+            </div>
+
+            <div id="presentation">
+                <div id="intro-texte">
+                    <h3>Qu'est-ce qu'Outer Wilds ?</h3>
+                    <p>
+                        Outer Wilds est un jeu vidéo indépendant d'aventure et d'exploration spatiale développé par
+                        Mobius Digital et publié par Annapurna Interactive en 2019.
+                    </p>
+                    <p>
+                        Le joueur incarne un jeune astronaute qui explore un mystérieux système solaire prisonnier d'une
+                        boucle temporelle.
+                    </p>
+                    <p>
+                        La progression repose sur la curiosité, l'observation et l'acquisition de connaissances plutôt
+                        que sur l'amélioration des capacités du personnage.
+                    </p>
+                </div>
+                <img src="assets/media/img/village.png" alt="Village d'Âtrebois">
+            </div>
+
+            <div id="informations">
+                <div>
+                    <ion-icon name="calendar-outline"></ion-icon>
+                    <h3>Date de sortie</h3>
+                    <p>30 mai 2019</p>
+                </div>
+
+                <div>
+                    <ion-icon name="game-controller-outline"></ion-icon>
+                    <h3>Genre</h3>
+                    <p>Aventure et exploration</p>
+                </div>
+
+                <div>
+                    <ion-icon name="code-slash-outline"></ion-icon>
+                    <h3>Développeur</h3>
+                    <p>Mobius Digital</p>
+                </div>
+
+                <div>
+                    <ion-icon name="business-outline"></ion-icon>
+                    <h3>Éditeur</h3>
+                    <p>Annapurna Interactive</p>
+                </div>
+
+                <div>
+                    <ion-icon name="person-outline"></ion-icon>
+                    <h3>Mode de jeu</h3>
+                    <p>Solo</p>
+                </div>
+
+                <div>
+                    <ion-icon name="trophy-outline"></ion-icon>
+                    <h3>Distinction</h3>
+                    <p>BAFTA du meilleur jeu 2020</p>
+                </div>
+            </div>
+
+            <div id="bande-annonce">
+                <h3>Bande-annonce officielle</h3>
+                <iframe src="https://www.youtube.com/embed/ZKJUMMCJvGM" title="Bande-annonce d'Outer Wilds"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </section>
+
+        <section id="systeme-solaire">
+
+            <h2>Le système solaire</h2>
+            <p>Chaque planète possède son propre environnement,
+                ses particularités et ses mystères à découvrir.</p>
+
+            <div id="galerie-astres">
+                <div class="astre">
+                    <img src="assets/media/img/sab_rouge.jpg" alt="Sablière rouge">
+                    <h4>Sablière rouge</h4>
+                    <p>Un monde désertique parcouru de cavernes
+                        souterraines.</p>
+                </div>
+
+                <div class="astre">
+                    <img src="assets/media/img/sab_noire.jpg" alt="Sablière noire">
+                    <h4>Sablière noire</h4>
+                    <p>Une planète dont le sable se déverse
+                        progressivement sur sa jumelle.</p>
+                </div>
+
+                <div class="astre">
+                    <img src="assets/media/img/atrebois.jpg" alt="Âtrebois">
+                    <h4>Âtrebois</h4>
+                    <p>Une planète tranquille et oxygénée, c'est votre planète d'origine.</p>
+                </div>
+
+                <div class="astre">
+                    <img src="assets/media/img/cravite.jpg" alt="Cravité">
+                    <h4>Cravité</h4>
+                    <p>Une étrange planète creuse possédant un trou noir en son centre.</p>
+                </div>
+
+                <div class="astre">
+                    <img src="assets/media/img/leviathe.jpg" alt="Léviathe">
+                    <h4>Léviathe</h4>
+                    <p>Une planète gazeuse cachant un océan déchaîné et des tornades.</p>
+                </div>
+
+                <div class="astre">
+                    <img src="assets/media/img/sombronces.jpg" alt="Sombronces">
+                    <h4>Sombronces</h4>
+                    <p>Une planète rongée de l'intérieur par des ronces qui dilatent l'espace, la dernière du système
+                        stellaire.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="voyageurs">
+
+            <h2>Les voyageurs</h2>
+            <p>
+                Dispersés aux quatre coins du système solaire,
+                les voyageurs du Programme Odyssée
+                explorent les astres à la recherche de nouvelles
+                découvertes. Chacun possède sa propre personnalité
+                et peut être localisé grâce à sa mélodie.
+            </p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Portrait</th>
+                        <th>Nom</th>
+                        <th>Localisation</th>
+                        <th>Instrument</th>
+                        <th>Domaine d'expertise</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><img src="assets/media/img/esker.png" alt="Esker"></td>
+                        <td>Esker</td>
+                        <td>Rocaille (satellite d'Âtrebois)</td>
+                        <td>Sifflement</td>
+                        <td>Surveillance lunaire</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="assets/media/img/chail.png" alt="Chail"></td>
+                        <td>Chail</td>
+                        <td>Sablière rouge</td>
+                        <td>Percussions</td>
+                        <td>Astronomie</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="assets/media/img/riebeck.png" alt="Riébeck"></td>
+                        <td>Riébeck</td>
+                        <td>Cravité</td>
+                        <td>Banjo</td>
+                        <td>Archéologie</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="assets/media/img/gabbro.png" alt="Gabbro"></td>
+                        <td>Gabbro</td>
+                        <td>Léviathe</td>
+                        <td>Flûte</td>
+                        <td>Exploration spatiale</td>
+                    </tr>
+
+                    <tr>
+                        <td><img src="assets/media/img/feldspath.png" alt="Feldspath"></td>
+                        <td>Feldspath</td>
+                        <td>Sombronces</td>
+                        <td>Harmonica</td>
+                        <td>Pilotage</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </section>
+
+        <section id="nomaïs">
+
+            <h2>Les Nomaïs</h2>
+            <div class="nomai">
+                <img src="assets/media/img/statue.jpg" alt="Une statue Nomaï">
+                <div>
+                    <h3>Une civilisation ancienne</h3>
+                    <p>
+                        Les Nomaïs sont une espèce nomade qui parcourait
+                        l'univers à la recherche de nouvelles connaissances.
+                        Attirés par un mystérieux signal, ils sont arrivés
+                        dans le système stellaire bien avant le développement
+                        de la civilisation âtrienne.
+                    </p>
+                </div>
+            </div>
+
+            <div class="nomai">
+                <div>
+                    <h3>Un héritage scientifique</h3>
+                    <p>
+                        Leurs connaissances leur ont permis de développer
+                        des technologies remarquables, notamment la
+                        manipulation de la gravité et la téléportation.
+                        Leurs constructions témoignent de leur ingéniosité
+                        et de leur curiosité scientifique.
+                    </p>
+                </div>
+                <img src="assets/media/img/vestiges.jpg" alt="Vestiges de la civilisation nomaïe">
+            </div>
+
+            <div class="nomai">
+                <img src="assets/media/img/intrus.jpg" alt="L'Intrus">
+                <div>
+                    <h3>Une disparition tragique</h3>
+                    <p>
+                        L'arrivée d'une comète nommée l'Intrus bouleversa
+                        leur histoire. Une substance mortelle, la matière
+                        fantôme, se répandit dans le système solaire,
+                        mettant brutalement fin à leur civilisation locale.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="conclusion">
+
+            <div id="banniere-fin">
+                <h2>Au-delà de l'exploration</h2>
+                <p>
+                    Au-delà de ses énigmes et de son univers fascinant,
+                    Outer Wilds nous invite à réfléchir à notre propre
+                    existence et à notre rapport à l'inconnu.
+                </p>
+
+                <div id="questions">
+                    <div class="question">
+                        <ion-icon name="compass-outline"></ion-icon>
+                        <h3>La curiosité</h3>
+                        <p>
+                            Pourquoi cherchons-nous constamment à
+                            comprendre ce qui nous entoure ?
+                        </p>
+                    </div>
+
+                    <div class="question">
+                        <ion-icon name="book-outline"></ion-icon>
+                        <h3>La connaissance</h3>
+                        <p>
+                            La quête du savoir doit-elle connaître
+                            des limites ?
+                        </p>
+                    </div>
+
+                    <div class="question">
+                        <ion-icon name="hourglass-outline"></ion-icon>
+                        <h3>La finitude</h3>
+                        <p>
+                            Comment donner un sens à notre existence
+                            lorsque toute chose est destinée à disparaître ?
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <p id="question-finale">
+                Et si la véritable importance du voyage résidait
+                dans ce que nous découvrons en chemin ?
+            </p>
+
+        </section>
+    </main>
+
+    <footer>
+
+        <div id="footer-contenu">
+
+            <div id="footer-presentation">
+                <img src="assets/media/img/logo.png" alt="Outer Wilds">
+                <p>
+                    Site informatif non officiel réalisé dans
+                    le cadre du cours de mise en page Web
+                    au Collège de Maisonneuve.
+                </p>
+                <div id="reseaux-sociaux">
+                    <a href="https://www.youtube.com/@mobiusdigitalgames">
+                        <ion-icon name="logo-youtube"></ion-icon>
+                    </a>
+
+                    <a href="https://www.reddit.com/r/outerwilds/">
+                        <ion-icon name="logo-reddit"></ion-icon>
+                    </a>
+
+                    <a href="https://store.steampowered.com/app/753640/Outer_Wilds/">
+                        <ion-icon name="logo-steam"></ion-icon>
+                    </a>
+                </div>
+            </div>
+
+            <div id="sources">
+                <h3>Sources</h3>
+
+                <a href="https://www.mobiusdigitalgames.com/outer-wilds.html">
+                    Mobius Digital
+                </a>
+
+                <a href="https://annapurnainteractive.com/games/outer-wilds">
+                    Annapurna Interactive
+                </a>
+
+                <a href="https://outer-wilds.fandom.com/fr/wiki/Wiki_Outer_Wilds">
+                    Wiki Outer Wilds
+                </a>
+
+                <a href="https://store.steampowered.com/app/753640/Outer_Wilds/">
+                    Steam
+                </a>
+            </div>
+
+            <div id="suggestions">
+                <h3>Vos suggestions</h3>
+                <p>Une erreur ou une idée d'amélioration ?</p>
+                
+                <form>
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Hatchling">
+
+                    <label for="courriel">Adresse courriel</label>
+                    <input type="email" id="courriel" name="courriel" placeholder="atrien@odysee.com">
+
+                    <label for="sujet">Sujet</label>
+                    <select id="sujet" name="sujet">
+                        <option value="">Choisir un sujet</option>
+                        <option value="correction">Correction d'une erreur</option>
+                        <option value="contenu">Ajout de contenu</option>
+                        <option value="visuel">Amélioration visuelle</option>
+                        <option value="autre">Autre</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Décrivez votre suggestion"></textarea>
+
+                    <button type="button" aria-label="Envoyer">Envoyer</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div id="credits">
+            <p>Félix Martin — TP2 — Collège de Maisonneuve — 2026</p>
+        </div>
+
+    </footer>
+</body>
+
+</html>
